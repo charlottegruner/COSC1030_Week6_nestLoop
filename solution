@@ -1,0 +1,32 @@
+/* Prompt the user for a number, use a loop to create a 
+ * the following graphic: if n is 5, the graphic would look like
+ *     1
+ *    22
+ *   333
+ *  4444
+ * 55555
+ */
+
+#include <iostream>
+using namespace std;
+
+int main()
+{
+        int number;
+        cout << "Enter a number: ";
+        cin >> number;
+
+        /* for each row, how many spaces and how many characters? */
+
+        for (int row = 1; row <= number; row++)
+        {
+                /* print out the correct number of spaces for the row */
+                for (int col = 1; col <= number - row; col++)
+                {
+                        cout << " ";
+                }
+                cout << endl;
+        }
+
+
+}
